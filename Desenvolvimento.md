@@ -1,1 +1,5 @@
-Welcome to the filme_app wiki!
+- Começamos criando um asset que recebeu os dados do nosso arquivo JSON para serem usados na aplicação, e adicionamos o caminho do arquivo no "pubspec.yalm". <br>![image](https://github.com/user-attachments/assets/ebfe6d6f-08d5-4fb6-8819-17fbd6bd1589)
+![image](https://github.com/user-attachments/assets/a90245f9-c554-4c29-bf14-293a8ce73d70)
+
+<br><br>
+-
