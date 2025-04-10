@@ -9,3 +9,5 @@ Utilizamos um arquivo JSON disponível na internet, que contém uma lista de fil
   - Writer (Escritor) = nome do roteirista do filme; <br>
   - Actors (Atores) = nome dos atores principais e mais relevantes da obra;
   -  Plot (Trama) = pequena descrição do filme. 
+
+![image](https://github.com/user-attachments/assets/aaa3c27b-7011-40ba-a1d5-b98b7c18e576)
