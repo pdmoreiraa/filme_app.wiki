@@ -2,4 +2,6 @@
 ![image](https://github.com/user-attachments/assets/a90245f9-c554-4c29-bf14-293a8ce73d70)
 
 <br><br>
--
+- Criamos a classe "Filme" com os atributos presentes no arquivo JSON. <br> 
+![image](https://github.com/user-attachments/assets/22055b38-d9e4-41d3-9add-b7d3ff8d5c14)
+
