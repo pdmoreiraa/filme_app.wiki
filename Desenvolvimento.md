@@ -6,7 +6,7 @@
 ![image](https://github.com/user-attachments/assets/22055b38-d9e4-41d3-9add-b7d3ff8d5c14)
 <br> 
 - Adicionamos as funções para criar um objeto do arquivo JSON, e depois transformar esse objeto em um JSON novamente. <br>
-![image](https://github.com/user-attachments/assets/2243c8ae-c475-4dd5-9857-b37843313eeb)
+![Image](https://github.com/user-attachments/assets/5751d592-1eee-4270-99e4-1f4400ab0781)
 
 <br><br> 
 
