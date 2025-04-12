@@ -4,4 +4,8 @@
 <br><br>
 - Criamos a classe "Filme" com os atributos presentes no arquivo JSON. <br> 
 ![image](https://github.com/user-attachments/assets/22055b38-d9e4-41d3-9add-b7d3ff8d5c14)
+<br> 
+- Adicionamos as funções para criar um objeto do arquivo JSON, e depois transformar esse objeto em um JSON novamente. 
+![image](https://github.com/user-attachments/assets/3afc6275-1b78-4107-9073-7d1b76a60cbd)
+
 
