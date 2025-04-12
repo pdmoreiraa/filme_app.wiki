@@ -6,7 +6,13 @@
 ![image](https://github.com/user-attachments/assets/22055b38-d9e4-41d3-9add-b7d3ff8d5c14)
 <br> 
 - Adicionamos as funções para criar um objeto do arquivo JSON, e depois transformar esse objeto em um JSON novamente. <br>
-![Image](https://github.com/user-attachments/assets/5751d592-1eee-4270-99e4-1f4400ab0781)
+![image](https://github.com/user-attachments/assets/5751d592-1eee-4270-99e4-1f4400ab0781)
 
 <br><br> 
+- Criamos uma lista que guarda os objetos de da classe "Filme". Depois, conta quantos filmes foram carregados e atualiza a tela.
+![image](https://github.com/user-attachments/assets/7dcb4f1b-d55a-4dc7-82f8-ce6cd7634468)
+
+<br><br>
+- Criamos a função para sortear um filme aleatoriamente da lista de filmes. Ele escolhe um número qualquer dentro da quantidade de filmes disponíveis, usa esse número para pegar um filme da lista e guarda esse filme sorteado na váriavel para exibir na tela.
+![image](https://github.com/user-attachments/assets/092ee15f-4adc-4b5f-925b-b01aecca6cf6)
 
