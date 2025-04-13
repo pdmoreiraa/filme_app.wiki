@@ -4,9 +4,10 @@
 <br><br>
 - Criamos a classe "Filme" com os atributos presentes no arquivo JSON. <br> 
 ![image](https://github.com/user-attachments/assets/22055b38-d9e4-41d3-9add-b7d3ff8d5c14)
-<br> 
+
+<br><br>
 - Adicionamos as funções para criar um objeto do arquivo JSON, e depois transformar esse objeto em um JSON novamente. <br>
-![image](https://github.com/user-attachments/assets/b1272950-108c-4371-a643-6fd65f7a262d)
+![image](https://github.com/user-attachments/assets/4bec9316-9f30-40f5-82e9-dcd7acf5c737)
 
 <br><br> 
 - Criamos uma lista que guarda os objetos de da classe "Filme". Depois, conta quantos filmes foram carregados e atualiza a tela.<br> 
